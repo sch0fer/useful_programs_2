@@ -2,8 +2,8 @@
 
 ## Strona
 
-https://NAZWA-UZYTKOWNIKA.github.io/edukacja/
-    
+https://sch0fer.github.io/edukacja/
+
 ## Repozytorium
 
-https://github.com/NAZWA-UZYTKOWNIKA/edukacja
+https://github.com/sch0fer/edukacja
